@@ -1,10 +1,13 @@
 defmodule Aoc26 do
-  alias D1.P1, as: D1p1
-
-  @days [{"D1", D1p1}]
+  @days [
+    {"D1", "P1", D1.P1},
+    {"D1", "P2", D1.P2}
+  ]
 
   def run(kind) when is_atom(kind) do
-    Enum.map(@days, fn {day, mod} -> load(kind, day) |> mod.run() end)
+    Enum.map(@days, fn {day, part, mod} ->
+      {day, part, load(kind, day) |> mod.run()}
+    end)
   end
 
   def load(:input, day), do: Path.join(__DIR__, day) |> Path.join("input.txt") |> load()

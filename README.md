@@ -1,21 +1,7 @@
 # Aoc26
 
-**TODO: Add description**
+My human meat brain only advent of code entirely in elixir.
 
-## Installation
+## Running
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `aoc26` to your list of dependencies in `mix.exs`:
-
-```elixir
-def deps do
-  [
-    {:aoc26, "~> 0.1.0"}
-  ]
-end
-```
-
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/aoc26>.
-
+Running is easy if you have elixir already just checkout the repo and run `iex -S mix` and run `Aoc26.run(:input)`
