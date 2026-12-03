@@ -1,7 +1,8 @@
 defmodule Aoc26 do
   @days [
     {"D1", "P1", D1.P1},
-    {"D1", "P2", D1.P2}
+    {"D1", "P2", D1.P2},
+    {"D2", "P1", D2.P1}
   ]
 
   def run(kind) when is_atom(kind) do
